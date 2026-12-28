@@ -1,0 +1,13 @@
+panel,id_i,id_ii,target,T/K,p/bar,uptake_a,uptake_b,stdev_a,stdev_b,ratio_i_ii
+C,DB0-m3_o6_o27_f0_nbo.sym.33,DB0-m2_o6_o27_f0_nbo.sym.30,methane_purification_CO2,298,0.1,0.191091,0.214609,0.020081,0.026289,0.890414661081
+C,DB0-m3_o6_o27_f0_nbo.sym.33,DB0-m2_o6_o27_f0_nbo.sym.30,methane_purification_CO2,298,1,1.826457,1.155214,0.113926,0.142292,1.58105511187
+B,DB0-m3_o7_o7_f0_nbo.sym.48,DB0-m2_o7_o7_f0_nbo.sym.45,methane_purification_CO2,298,0.1,0.112715,0.07151,0.020242,0.010865,1.57621311705
+B,DB0-m3_o7_o7_f0_nbo.sym.48,DB0-m2_o7_o7_f0_nbo.sym.45,methane_purification_CO2,298,1,0.773601,0.399941,0.068384,0.00604,1.93428780745
+A,DB0-m3_o11_o17_f0_pcu.sym.32,DB0-m3_o12_o20_f0_pcu.sym.24,methane_purification_CO2,298,0.1,0.454199,0.162135,0.055965,0.02254,2.80136306165
+A,DB0-m3_o11_o17_f0_pcu.sym.32,DB0-m3_o12_o20_f0_pcu.sym.24,methane_purification_CO2,298,1,4.30614,1.675407,0.444242,0.11989,2.57020532921
+D,DB0-m2_o23_o28_f0_nbo.sym.21,DB0-m2_o23_o28_f0_nbo.sym.4,methane_purification_CO2,298,0.1,0.147318,0.157957,0.016697,0.016861,0.932646226505
+D,DB0-m2_o23_o28_f0_nbo.sym.21,DB0-m2_o23_o28_f0_nbo.sym.4,methane_purification_CO2,298,1,1.468355,1.243148,0.143189,0.088765,1.1811586392
+E,DB0-m3_o440_o155_f0_fsc.sym.26,DB0-m3_o152_o155_f0_fsc.sym.27,methane_purification_CO2,298,0.1,1.279835,1.720879,0.097624,0.185946,0.743710045854
+E,DB0-m3_o440_o155_f0_fsc.sym.26,DB0-m3_o152_o155_f0_fsc.sym.27,methane_purification_CO2,298,1,4.967141,5.310852,0.299186,0.269105,0.935281382347
+F,DB0-m9_o17_o27_f0_sra.sym.117,DB0-m9_o17_o27_f0_sra.sym.116,methane_purification_CO2,298,0.1,0.387599,0.350752,0.022215,0.042657,1.10505143235
+F,DB0-m9_o17_o27_f0_sra.sym.117,DB0-m9_o17_o27_f0_sra.sym.116,methane_purification_CO2,298,1,2.47264,2.599972,0.253598,0.211756,0.95102562643

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the matched adsorption study and identify the commit you used."
+title: "Gas Adsorption in Structurally Matched Metal–Organic Frameworks with Different Linkers and Metals"
+type: software
+authors:
+  - family-names: Alimardani
+    given-names: Hosein
+  - family-names: Di Bella
+    given-names: Angelo
+  - family-names: Abaei
+    given-names: Shayan
+  - family-names: Hadji-Thomas
+    given-names: Andre
+  - family-names: Fletcher
+    given-names: Ashleigh
+  - family-names: Asgari
+    given-names: Mehrdad
+repository-code: "https://github.com/alimardani76/isogeometric_mof"
+keywords:
+  - metal-organic frameworks
+  - gas adsorption
+  - matched pairs
+  - porous materials

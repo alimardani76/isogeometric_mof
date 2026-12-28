@@ -1,0 +1,25 @@
+panel,endpoint,framework_id,component_formula,multiplicity,adjacency_fingerprint,nitro_like_N_per_component,ethyl_like_end_per_component,methyl_like_end_per_component,stable_across_three_cutoffs
+A,i,DB0-m3_o11_o17_f0_pcu.sym.32,C18H8O4,1,C-CCC*8 C-CCH*8 C-COO*2 O-C*4,0,0,0,True
+A,i,DB0-m3_o11_o17_f0_pcu.sym.32,C2H4N2,1,C-CHN*2 N-CH*2,0,0,0,True
+A,i,DB0-m3_o11_o17_f0_pcu.sym.32,C6H3N1O6,1,C-CCH*3 C-CCN*1 C-COO*2 N-COO*1 O-C*4 O-N*2,1,0,0,True
+A,ii,DB0-m3_o12_o20_f0_pcu.sym.24,C2H4N2,1,C-CHN*2 N-CH*2,0,0,0,True
+A,ii,DB0-m3_o12_o20_f0_pcu.sym.24,C6N4O12,1,C-CCN*4 C-COO*2 N-COO*4 O-C*4 O-N*8,4,0,0,True
+A,ii,DB0-m3_o12_o20_f0_pcu.sym.24,C8O4,1,C-CC*6 C-COO*2 O-C*4,0,0,0,True
+D,i,DB0-m2_o23_o28_f0_nbo.sym.21,C14H12O4,4,C-CC*4 C-CCCC*2 C-CCHH*6 C-COO*2 O-C*4,0,0,0,True
+D,i,DB0-m2_o23_o28_f0_nbo.sym.21,C16H16O4,4,C-CC*4 C-CCCC*2 C-CCCH*1 C-CCHH*6 C-CHHH*1 C-COO*2 O-C*4,0,1,0,True
+D,i,DB0-m2_o23_o28_f0_nbo.sym.21,C28H12N2O8,4,C-CCC*8 C-CCH*12 C-CCN*2 C-CNO*4 C-COO*2 N-CCC*2 O-C*8,0,0,0,True
+D,ii,DB0-m2_o23_o28_f0_nbo.sym.4,C14H12O4,4,C-CC*4 C-CCCC*2 C-CCHH*6 C-COO*2 O-C*4,0,0,0,True
+D,ii,DB0-m2_o23_o28_f0_nbo.sym.4,C15H14O4,4,C-CC*4 C-CCCC*2 C-CCCH*1 C-CCHH*5 C-CHHH*1 C-COO*2 O-C*4,0,0,1,True
+D,ii,DB0-m2_o23_o28_f0_nbo.sym.4,C28H12N2O8,4,C-CCC*8 C-CCH*12 C-CCN*2 C-CNO*4 C-COO*2 N-CCC*2 O-C*8,0,0,0,True
+E,i,DB0-m3_o440_o155_f0_fsc.sym.26,C18H6O8,1,C-CC*2 C-CCC*6 C-CCH*6 C-COO*4 O-C*8,0,0,0,True
+E,i,DB0-m3_o440_o155_f0_fsc.sym.26,C28H12N2O8,1,C-CCC*16 C-CCH*4 C-CHN*4 C-COO*4 N-CC*2 O-C*4 O-CH*4,0,0,0,True
+E,ii,DB0-m3_o152_o155_f0_fsc.sym.27,C22H8O8,1,C-CCC*10 C-CCH*8 C-COO*4 O-C*8,0,0,0,True
+E,ii,DB0-m3_o152_o155_f0_fsc.sym.27,C26H12N2O4,1,C-CCC*14 C-CCH*6 C-CHN*4 C-COO*2 N-CC*2 O-C*2 O-CH*2,0,0,0,True
+F,i,DB0-m9_o17_o27_f0_sra.sym.117,C17H7N5O4,2,C-CCC*5 C-CCH*7 C-CN*1 C-CNN*2 C-COO*2 N-C*1 N-CN*4 O-C*4,0,0,0,True
+F,i,DB0-m9_o17_o27_f0_sra.sym.117,C18H8O4,2,C-CCC*8 C-CCH*8 C-COO*2 O-C*4,0,0,0,True
+F,i,DB0-m9_o17_o27_f0_sra.sym.117,O1,4,O-*1,0,0,0,True
+F,ii,DB0-m9_o17_o27_f0_sra.sym.116,C16H8N4O4,1,C-CCC*4 C-CCH*8 C-CNN*2 C-COO*2 N-CN*4 O-C*4,0,0,0,True
+F,ii,DB0-m9_o17_o27_f0_sra.sym.116,C17H7N5O4,1,C-CCC*5 C-CCH*7 C-CN*1 C-CNN*2 C-COO*2 N-C*1 N-CN*4 O-C*4,0,0,0,True
+F,ii,DB0-m9_o17_o27_f0_sra.sym.116,C18H8O4,1,C-CCC*8 C-CCH*8 C-COO*2 O-C*4,0,0,0,True
+F,ii,DB0-m9_o17_o27_f0_sra.sym.116,C19H7N1O4,1,C-CCC*9 C-CCH*7 C-CN*1 C-COO*2 N-C*1 O-C*4,0,0,0,True
+F,ii,DB0-m9_o17_o27_f0_sra.sym.116,O1,4,O-*1,0,0,0,True

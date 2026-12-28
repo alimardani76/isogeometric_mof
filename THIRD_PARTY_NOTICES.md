@@ -19,8 +19,7 @@ Dataset used by this project:
 Zenodo DOI `10.5281/zenodo.16802743`.
 
 The public Git release does not mirror the broad ARC-MOF raw archive. The 12
-ARC-MOF-derived structural CIF byte files used in the private structural-panel
-handoff are also excluded from the public Git tree; their identifiers and
+ARC-MOF-derived structural CIF byte files used in the structural analysis are also excluded from the public Git tree; their identifiers and
 SHA-256 provenance are retained.
 
 ## CrystalNets.jl

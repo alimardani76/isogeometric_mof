@@ -1,75 +1,66 @@
-# Figures
+# Figures and tables
 
-This directory preserves the historical Step 3 paper-facing outputs while the
-publication release is canonicalized.
+[Study](../README.md) · [Data dictionary](../analysis/README.md) · [Rendering instructions](../artwork/README.md)
 
-## Release status
+## Figures
 
-- **Figures 1-4:** final redesigned PDF + 200-dpi PNG assets are installed.
-- **Figure 5:** **complete on the release branch.** The paper-facing
-  `figures/main/Figure_05.pdf` is byte-identical to
-  `structural_panel/figures/final/Structural_Panel_FINAL.pdf`.
-- **Figure 6:** final selected-case RASPA validation PDF + 200-dpi PNG is installed.
-- **SI Figures S01-S06:** final PDF + 200-dpi PNG assets are installed under
-  `figures/supplementary/`.
+| PDF | What to read | Data |
+| --- | --- | --- |
+| [1](Figure_01.pdf) | Pair construction, sample sizes and connected families | [Table 1](../analysis/context/Table_1.csv) · [caliper sensitivity support](../analysis/inputs/caliper_sensitivity_support.csv) |
+| [2](Figure_02.pdf) | Excess uptake gaps under two control designs and residual adjustment | [primary controls](../analysis/inputs/primary_controls.csv) · [symmetric controls](../analysis/inputs/symmetric_controls.csv) · [Table S05 Residual Adjustment](../analysis/context/Table_S05_Residual_Adjustment.csv) |
+| [3](Figure_03.pdf) | Enthalpy, pressure and guest dependence | [heat by pressure](../artwork/data/main/heat_by_pressure.csv) · [Table S04 Guest Specificity](../analysis/context/Table_S04_Guest_Specificity.csv) |
+| [4](Figure_04.pdf) | Working capacity and selectivity for the population and selected examples | [Table S08 Process Translation](../analysis/context/Table_S08_Process_Translation.csv) · [case processes](../artwork/data/main/case_processes.csv) |
+| [5](Figure_05.pdf) | Chemical differences and local views in six pairs | [Table S09](../analysis/context/Table_S09.csv) · [Table S10](../analysis/context/Table_S10.csv) · [image map](../artwork/structures/image_map.csv) |
+| [6](Figure_06.pdf) | Uptake ratios and charge sensitivity for eight pairs | [final pair statistics publication](../analysis/inputs/final_pair_statistics_publication.csv) · [all run results](../analysis/inputs/all_run_results.csv) |
+| [S1](Figure_S01.pdf) | Control comparisons across scales | [Table S02 Control Summary](../analysis/context/Table_S02_Control_Summary.csv) |
+| [S2](Figure_S02.pdf) | State-level heat and pressure associations | [heat by state](../artwork/data/si/heat_by_state.csv) · [heat by pressure](../artwork/data/si/heat_by_pressure.csv) |
+| [S3](Figure_S03.pdf) | Guest and operating condition | [Table S04 Guest Specificity](../analysis/context/Table_S04_Guest_Specificity.csv) |
+| [S4](Figure_S04.pdf) | Partner choice, topology and adjustment | [partner matching](../artwork/data/si/partner_matching.csv) · [summary](../analysis/topology/summary.csv) · [Table S05 Residual Adjustment](../analysis/context/Table_S05_Residual_Adjustment.csv) |
+| [S5](Figure_S05.pdf) | Normalized geometry differences | [case processes](../artwork/data/main/case_processes.csv) |
+| [S6](Figure_S06.pdf) | Signed log ratios and interaction energies | [final pair statistics publication](../analysis/inputs/final_pair_statistics_publication.csv) |
+| [S7](Figure_S07.pdf) | Paired comparisons within narrower limits | [matching sensitivity](../analysis/results/matching_sensitivity.csv) |
 
-The superseded quantitative SVGs for Figures 1-4 and 6 are intentionally absent.
-The stale historical Figure 5 PNG/SVG variants also remain removed.
+[Graphical abstract](Graphical_Abstract_TOC.pdf) · Counts refer to the primary absolute log gap in Figure 2A.
 
-## Canonical quantitative/RASPA source layer
+## Article and Supporting Information tables
 
-The finalized quantitative/RASPA publication renderer and frozen compact source
-tables are under `../reproduce/figures/`.
+Each row links to the data underlying a table. Some files contain additional conditions or more digits than the printed display.
 
-Final panel-level source/provenance records are under
-`../provenance/publication_figures/`, and the compact selected-case RASPA
-release/audit layer is under `../validation/raspa/`.
+| Table | Quantity | Data |
+| --- | --- | --- |
+| 1 | Pairs, families and distinct substitutions | [Table 1](../analysis/context/Table_1.csv) |
+| 2 | Metal ratios and paired pressure factors at 298 K | [Table 2](../analysis/context/Table_2.csv) |
+| S1 | Condition coverage and scaling | [Table S01 Condition Coverage](../analysis/context/Table_S01_Condition_Coverage.csv) |
+| S2 | Control summaries | [Table S02 Control Summary](../analysis/context/Table_S02_Control_Summary.csv) |
+| S3 | Heat of adsorption | [Table S03 HOA Summary](../analysis/context/Table_S03_HOA_Summary.csv) |
+| S4 | Guest specificity | [Table S04 Guest Specificity](../analysis/context/Table_S04_Guest_Specificity.csv) |
+| S5 | Residual geometry adjustment | [Table S05 Residual Adjustment](../analysis/context/Table_S05_Residual_Adjustment.csv) |
+| S6 | Balance | [Table S06 Balance](../analysis/context/Table_S06_Balance.csv) |
+| S7 | Family exclusion | [Table S07 Family Exclusion](../analysis/context/Table_S07_Family_Exclusion.csv) |
+| S8 | Translation to process metrics | [Table S08 Process Translation](../analysis/context/Table_S08_Process_Translation.csv) |
+| S9 | Endpoint identifiers and mean metal charges | [Table S09](../analysis/context/Table_S09.csv) |
+| S10 | Ranks, support and concordance | [Table S10](../analysis/context/Table_S10.csv) |
+| S11 | Endpoint order and simulation cases | [final pair statistics publication](../analysis/inputs/final_pair_statistics_publication.csv) |
+| S12 | Cell replication, cutoffs and absolute framework charge | [simulation settings](../analysis/context/simulation_settings.csv) |
+| S13 | Run statistics and uncertainty | [final pair statistics publication](../analysis/inputs/final_pair_statistics_publication.csv) · [all run results](../analysis/inputs/all_run_results.csv) |
+| S14 | Geometry model sensitivity | [geometry models](../analysis/context/geometry_models.csv) · [geometry summary](../analysis/context/geometry_summary.csv) |
+| S15 | Strict reversals and ties | [process reversals](../analysis/context/process_reversals.csv) |
+| S16 | Sensitivity to geometric limits | [matching sensitivity](../analysis/results/matching_sensitivity.csv) |
+| S17 | A4 under the source and common protocols | [A4 comparison](../analysis/results/A4_comparison.csv) |
+| S18 | Oriented substitutions and pressure dependence | [metal direction](../analysis/results/metal_direction.csv) · [metal pressure](../analysis/results/metal_pressure.csv) |
+| S19 | Zn/Cu support by topology | [Zn Cu tier direction](../analysis/results/Zn_Cu_tier_direction.csv) |
+| S20 | Uptake per gram, crystal volume and cell | [figure5 bases](../analysis/results/figure5_bases.csv) · [normalization bounds](../analysis/results/normalization_bounds.csv) |
+| S21 | Topology restriction and family coverage | [metal support 35](../analysis/topology/metal_support_35.csv) · [metal 45](../analysis/topology/metal_45.csv) · [class 27](../analysis/topology/class_27.csv) |
 
-Superseded quantitative Step 3 renderers are retained only for provenance under
-`../archive/legacy_renderers/quantitative/`.
+## Figure 5 and the simulation endpoints
 
-Historical `../data/figure_source_data/Figure_06/` material belongs to the
-earlier audited figure architecture and is not the canonical source for the
-final selected-case RASPA Figure 6.
+Use the ARC–MOF identifiers below to join displayed structures to numerical results. Endpoints i and ii map to the reported A and B. The native simulation ordering can differ.
 
-## Canonical structural-panel module
-
-The authoritative structural-panel Git handoff is versioned under
-`../structural_panel/`.
-
-Verified public-release contents:
-
-- 89 tracked structural-panel files in the public Git release;
-- 12 structural CIF identities/hashes retained as provenance, with the CIF byte
-  files intentionally excluded from redistribution;
-- 35 Python rendering/validation source files;
-- 24 final high-resolution source PNGs;
-- final editable PowerPoint and exported PDF;
-- panel/evidence/provenance manifests;
-- final freeze and QA documentation.
-
-`structural_panel/data/manifests/REPO_PAYLOAD_SHA256.csv` is preserved as the
-original authoritative handoff manifest. Public-release integrity verifies the 87 frozen non-CIF/non-README payload
-entries against that manifest, verifies the release-adapted structural README is
-tracked, and verifies that the 12 CIF byte files are absent from the public tree.
-
-## Canonical figure rule
-
-Every final paper-facing figure should have:
-
-1. one canonical final output;
-2. one clearly identified canonical renderer/source path;
-3. exact compact source data or explicit upstream provenance;
-4. a manifest/hash record linking source and output.
-
-Historical renderers are provenance assets, not competing canonical
-implementations.
-
-## Source-rights note
-
-The authoritative structural-panel handoff originally included 12 curated
-ARC-MOF-derived CIF inputs. For the public Git release, their byte files are
-excluded conservatively because this project does not independently grant or
-assume third-party redistribution rights. Their identities and SHA-256 hashes
-remain in the frozen provenance manifests. See
-`../provenance/source_data_policy.md`.
+| Panel | Case | Endpoint i | Endpoint ii |
+| --- | --- | --- | --- |
+| A | A1 | `DB0-m3_o11_o17_f0_pcu.sym.32` | `DB0-m3_o12_o20_f0_pcu.sym.24` |
+| B | A3 | `DB0-m3_o7_o7_f0_nbo.sym.48` | `DB0-m2_o7_o7_f0_nbo.sym.45` |
+| C | A4 | `DB0-m3_o6_o27_f0_nbo.sym.33` | `DB0-m2_o6_o27_f0_nbo.sym.30` |
+| D | A2 | `DB0-m2_o23_o28_f0_nbo.sym.21` | `DB0-m2_o23_o28_f0_nbo.sym.4` |
+| E | C1 | `DB0-m3_o440_o155_f0_fsc.sym.26` | `DB0-m3_o152_o155_f0_fsc.sym.27` |
+| F | C2 | `DB0-m9_o17_o27_f0_sra.sym.117` | `DB0-m9_o17_o27_f0_sra.sym.116` |
