@@ -1,0 +1,6 @@
+transition,pairs_full,families_full,pairs_restricted,families_restricted,series,log_agree,standardized_agree
+Co <-> Cu,198,186,197,186,9,9,9
+Co <-> Fe,76,70,67,65,9,9,9
+Cu <-> Fe,56,52,56,52,9,9,9
+Cu <-> Zn,131,119,119,110,9,9,9
+Fe <-> Zn,93,78,93,78,9,9,9

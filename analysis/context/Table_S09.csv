@@ -1,0 +1,13 @@
+panel,case,endpoint,framework_id,metal,mean_metal_charge
+A,A1,i,DB0-m3_o11_o17_f0_pcu.sym.32,Zn,1.0598805
+A,A1,ii,DB0-m3_o12_o20_f0_pcu.sym.24,Zn,1.013788
+B,A3,i,DB0-m3_o7_o7_f0_nbo.sym.48,Zn,1.29551866667
+B,A3,ii,DB0-m2_o7_o7_f0_nbo.sym.45,Cu,0.782846166667
+C,A4,i,DB0-m3_o6_o27_f0_nbo.sym.33,Zn,1.32771408333
+C,A4,ii,DB0-m2_o6_o27_f0_nbo.sym.30,Cu,0.993256
+D,A2,i,DB0-m2_o23_o28_f0_nbo.sym.21,Cu,1.037058
+D,A2,ii,DB0-m2_o23_o28_f0_nbo.sym.4,Cu,1.02874425
+E,C1,i,DB0-m3_o440_o155_f0_fsc.sym.26,Zn,1.0426345
+E,C1,ii,DB0-m3_o152_o155_f0_fsc.sym.27,Zn,1.0409115
+F,C2,i,DB0-m9_o17_o27_f0_sra.sym.117,V,1.3373075
+F,C2,ii,DB0-m9_o17_o27_f0_sra.sym.116,V,1.34997975

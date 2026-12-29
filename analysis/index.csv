@@ -1,0 +1,21 @@
+file,rows,unit
+A4_comparison.csv,2,pressure
+Zn_Cu_tier_direction.csv,16,window × topology subset × pressure
+figure5_bases.csv,108,panel × state
+figure5_position.csv,6,panel
+figure5_transition_frequency.csv,6,panel
+matching_family_equal_point_estimates.csv,216,window × class × scale × state
+matching_sensitivity.csv,216,window × class × scale × state
+metal_coverage.csv,35,metal transition
+metal_direction.csv,162,metal transition × state
+metal_pressure.csv,99,metal transition × series × topology subset
+normalization_bounds.csv,54,class × state
+selected_CO2_examples.csv,12,panel × pressure
+selected_nonmetal_connectivity.csv,24,endpoint × nonmetal component type
+six_motif_CO2_pairs.csv,12,motif pair × pressure
+transition_frequency.csv,8581,class × encoded transition
+topology/metal_support_35.csv,35,unordered metal substitution
+topology/five_transitions.csv,5,eligible substitution after restriction
+topology/metal_45.csv,45,metal substitution × pressure series
+topology/class_27.csv,27,intervention class × pressure series
+topology/summary.csv,2,aggregation level

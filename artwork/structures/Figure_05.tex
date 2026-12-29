@@ -1,0 +1,64 @@
+\documentclass[tikz,border=0mm]{standalone}
+\usepackage{fontspec}
+\IfFileExists{fonts/Arial.TTF}{\setmainfont[Path=fonts/,BoldFont=Arialbd.TTF]{Arial.TTF}}{\setmainfont{Arial}}
+\definecolor{navy}{HTML}{142E49}
+\definecolor{linker}{HTML}{215A95}
+\definecolor{metal}{HTML}{A04711}
+\definecolor{motif}{HTML}{674A95}
+\definecolor{muted}{HTML}{425970}
+\definecolor{pale}{HTML}{D8E0E7}
+\newcommand{\sizef}[1]{\fontsize{#1}{#1}\selectfont}
+\newcommand{\panelstart}[6]{%
+\begin{scope}[shift={(#1,#2)}]
+\colorlet{accent}{#3}
+\draw[accent,line width=0.8pt] (0,0)--(88,0);
+\node[anchor=west,text=accent] at (0,-3.5){\sizef{11}\bfseries #4};
+\node[anchor=west] at (6,-3.5){\sizef{8.6}\bfseries #5};
+\node[anchor=east,text=muted] at (88,-3.5){\sizef{7.6}#6};
+\draw[pale,thin] (44,-7)--(44,-53);
+}
+\newcommand{\showmof}[9]{%
+\begin{scope}[shift={(#1,0)}]
+\node[text=accent,anchor=west] at (0.6,-9){\sizef{7.4}\bfseries #2};
+\node at (23.4,-9){\sizef{6.85}\detokenize{#4}};
+\node at (22,-22.5){\includegraphics[width=29mm]{img/#8}};
+\draw[accent,dashed,line width=0.55pt] #7;
+\draw[pale] (1,-34.4)--(43,-34.4);
+\node at (11.5,-44){\includegraphics[width=21mm]{img/#9}};
+\node[anchor=west,text=accent] at (22.7,-41.8){\sizef{7.7}\bfseries #5};
+\node[anchor=west,text=muted] at (22.7,-46.1){\sizef{6.9}#6};
+\end{scope}}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,inner sep=0pt,outer sep=0pt,text=navy]
+\panelstart{0}{0}{linker}{A}{Largest linker gap}{pcu  /  A1}
+\showmof{0}{i}{A_i}{DB0-m3_o11_o17_f0_pcu.sym.32}{One center}{Nitro-like N}{(17,-22.5) ellipse (5.2 and 3.7)}{A_i_whole_3200x2400.png}{A_i_inset_3200x2400.png}
+\showmof{44}{ii}{A_ii}{DB0-m3_o12_o20_f0_pcu.sym.24}{Four centers}{Nitro-like N}{(17.5,-22.5) ellipse (5.2 and 3.7)}{A_ii_whole_3200x2400.png}{A_ii_inset_3200x2400.png}
+\end{scope}
+\panelstart{92}{0}{metal}{B}{Large metal gap}{nbo  /  A3}
+\showmof{0}{i}{B_i}{DB0-m3_o7_o7_f0_nbo.sym.48}{Zn node}{Local view}{(22,-22.5) circle (2.55)}{B_i_whole__Zn__DB0-m3_o7_o7_f0_nbo.sym.48.png}{B_i_inset__Zn__DB0-m3_o7_o7_f0_nbo.sym.48.png}
+\showmof{44}{ii}{B_ii}{DB0-m2_o7_o7_f0_nbo.sym.45}{Cu node}{Local view}{(22,-22.5) circle (2.55)}{B_ii_whole__Cu__DB0-m2_o7_o7_f0_nbo.sym.45.png}{B_ii_inset__Cu__DB0-m2_o7_o7_f0_nbo.sym.45.png}
+\end{scope}
+\panelstart{0}{-56}{metal}{C}{Pressure response}{nbo  /  A4}
+\showmof{0}{i}{C_i}{DB0-m3_o6_o27_f0_nbo.sym.33}{Zn–O}{2.024–2.029 Å}{(17.6,-22.5) circle (2.35)}{C_i_whole__Zn__DB0-m3_o6_o27_f0_nbo.sym.33.png}{C_i_inset__Zn__DB0-m3_o6_o27_f0_nbo.sym.33.png}
+\showmof{44}{ii}{C_ii}{DB0-m2_o6_o27_f0_nbo.sym.30}{Cu–O}{1.951–1.956 Å}{(17.6,-22.5) circle (2.35)}{C_ii_whole__Cu__DB0-m2_o6_o27_f0_nbo.sym.30.png}{C_ii_inset__Cu__DB0-m2_o6_o27_f0_nbo.sym.30.png}
+\end{scope}
+\panelstart{92}{-56}{linker}{D}{Smallest linker gap}{nbo  /  A2}
+\showmof{0}{i}{D_i}{DB0-m2_o23_o28_f0_nbo.sym.21}{Ethyl}{–CH\textsubscript{2}CH\textsubscript{3}}{(19.7,-21.25) circle (2.25)}{D_i_whole_3200x2400.png}{D_i_inset_3200x2400.png}
+\showmof{44}{ii}{D_ii}{DB0-m2_o23_o28_f0_nbo.sym.4}{Methyl}{–CH\textsubscript{3}}{(19.7,-21.25) circle (2.25)}{D_ii_whole_3200x2400.png}{D_ii_inset_3200x2400.png}
+\end{scope}
+\panelstart{0}{-112}{linker}{E}{Uptake and process ranks differ}{fsc  /  C1}
+\showmof{0}{i}{E_i}{DB0-m3_o440_o155_f0_fsc.sym.26}{Eight O}{C\textsubscript{28}H\textsubscript{12}N\textsubscript{2}O\textsubscript{8}}{(15.8,-23) ellipse (5.8 and 3.75)}{E_i_whole_3200x2400.png}{E_i_inset_3200x2400.png}
+\showmof{44}{ii}{E_ii}{DB0-m3_o152_o155_f0_fsc.sym.27}{Four O}{C\textsubscript{26}H\textsubscript{12}N\textsubscript{2}O\textsubscript{4}}{(22.4,-23) ellipse (7.8 and 3.8)}{E_ii_whole_3200x2400.png}{E_ii_inset_3200x2400.png}
+\end{scope}
+\panelstart{92}{-112}{motif}{F}{Exploratory motif pair}{sra  /  C2}
+\showmof{0}{i}{F_i}{DB0-m9_o17_o27_f0_sra.sym.117}{Three N}{Local crop}{(14.4,-26.3) circle (1.9)}{F_i_whole_3200x2400.png}{F_i_inset_3200x2400.png}
+\showmof{44}{ii}{F_ii}{DB0-m9_o17_o27_f0_sra.sym.116}{One N}{Local crop}{(26.3,-22.5) circle (1.9)}{F_ii_whole_3200x2400.png}{F_ii_inset_3200x2400.png}
+\end{scope}
+\draw[pale] (0,-165.5)--(180,-165.5);
+\node[anchor=west] at (0,-169.2){\sizef{7.4}\bfseries Local views};
+\foreach \x/\c/\e in {21/424242/Carbon,43/C82821/Oxygen,65/2254AF/Nitrogen,89/FAFAFA/Hydrogen,115/3676AA/Zinc,132/35859C/Zinc (A),155/BE5D1F/Copper}{
+\definecolor{atom}{HTML}{\c}\filldraw[fill=atom,draw=muted,line width=0.28pt] (\x,-169.2) circle (1.0);
+\node[anchor=west] at (\x+2,-169.2) {\sizef{7.25}\e};}
+\path (180,-172);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,3 @@
+target,T/K,p/bar,id_a,uptake_a,stdev_a,id_b,uptake_b,stdev_b,Zn_over_Cu,RASPA_ratio_S13
+methane_purification_CO2,298,0.1,DB0-m3_o6_o27_f0_nbo.sym.33,0.191091,0.020081,DB0-m2_o6_o27_f0_nbo.sym.30,0.214609,0.026289,0.890414661081,1.558
+methane_purification_CO2,298,1,DB0-m3_o6_o27_f0_nbo.sym.33,1.826457,0.113926,DB0-m2_o6_o27_f0_nbo.sym.30,1.155214,0.142292,1.58105511187,1.525

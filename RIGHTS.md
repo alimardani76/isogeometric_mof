@@ -21,7 +21,7 @@ should be cited through the upstream sources recorded in
 `THIRD_PARTY_NOTICES.md` and the provenance files.
 
 The 12 ARC-MOF-derived structural CIF byte files used during preparation of the
-frozen structural panel are not redistributed in the public Git release. Their
+structural panel in Figure 5 are not redistributed in the public Git release. Their
 identifiers and SHA-256 provenance remain recorded.
 
 A future explicit license for project-owned code would not automatically
