@@ -31,7 +31,7 @@ For CO₂, a ratio above one means that the first metal has higher uptake. The p
 | Zn/Fe | 93 | 78 | 1.113 | 1.072 | 0.948 [0.912, 0.995] |
 | Cu/Co | 198 | 186 | 1.022 | 1.006 | 0.985 [0.953, 1.008] |
 
-Zn has higher typical uptake in both comparisons. Its relative advantage increases against Cu and decreases against Fe. The *nbo* topology accounts for 119 of the 131 Zn/Cu pairs. None of those *nbo* pairs meet the narrowest matching limits. See [Table 2](analysis/context/Table_2.csv) and [topology subsets](analysis/results/Zn_Cu_tier_direction.csv).
+At both pressures, the median Zn/Cu and Zn/Fe uptake ratios exceed one. Zn’s relative advantage increases against Cu and decreases against Fe. The *nbo* topology accounts for 119 of the 131 Zn/Cu pairs. None of those *nbo* pairs meet the narrowest matching limits. See [Table 2](analysis/context/Table_2.csv) and [topology subsets](analysis/results/Zn_Cu_tier_direction.csv).
 
 ## Reproduce the comparisons
 
